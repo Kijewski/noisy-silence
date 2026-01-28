@@ -9,7 +9,7 @@ repository = "https://github.com/Kijewski/noisy-silence"
 description = "Output a continuous stream of (almost) silence"
 
 [dependencies]
-clap = { version = "4.5.54", features = ["cargo", "derive"] }
+clap = { version = "4.5.55", features = ["cargo", "derive"] }
 ctrlc = { version = "3.5.1", features = ["termination"] }
 displaydoc = "0.2.5"
 nodyn = { version = "0.2.2", default-features = false }
